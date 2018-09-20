@@ -7,7 +7,7 @@ If you use one of our skills you fully agree to this privacy policy.
 # **General**
 When you use our skills you have to talk to Alexa. This voice input is sent to Amazon and us where we use it to understand what our skill should do for you. This is absolutely necessary for our service to give you an appropriate answer.
 
-# **Data*
+# **Data**
 We never collect or share personal data with our skills.
 
 To improve our services we analyze automatically how often utterances are spoken and other analytics. This is done automatically by Amazon in the Amazon Developer Portal.
